@@ -1,0 +1,10 @@
+{
+  "appId": "com.grumpypotato.smartgoals",
+  "appName": "SMRT Goals",
+  "webDir": "www",
+  "backgroundColor": "#F5F4EF",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#F5F4EF"
+  }
+}

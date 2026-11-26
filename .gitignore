@@ -1,0 +1,5 @@
+node_modules/
+www/
+ios/App/build/
+ios/App/Pods/
+.DS_Store

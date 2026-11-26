@@ -1,0 +1,22 @@
+{
+  "name": "smart-goal-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple personal SMART goal tracker. Web app (GitHub Pages) and iOS app (Capacitor).",
+  "scripts": {
+    "build": "node scripts/build-www.js",
+    "ios:sync": "npm run build && npx cap sync ios",
+    "ios:open": "npx cap open ios",
+    "icons": "npx capacitor-assets generate --ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/ios": "^8.6.3",
+    "@capacitor/share": "^8.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3"
+  }
+}
